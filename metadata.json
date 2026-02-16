@@ -1,0 +1,7 @@
+{
+  "name": "Amanah",
+  "description": "A digital trust system for organizing borrowing between customers and shop owners with transparency and fairness.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
